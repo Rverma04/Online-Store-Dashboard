@@ -29,15 +29,14 @@ An interactive dashboard built in Advanced Excel to analyze online store sales d
 
 ## Repository Contents
 
-- `Data File` — source data used for the analysis
+- `Online Store Dashboard.xlsx` — Excel dashboard workbook
 - `Insights` — written summary of key findings
-- `Online Store Dashboard .png` — dashboard preview image
-- `Online Store Dashboard` — dashboard file
+- `Dashboard.png` — dashboard preview image
 
 ## How to Use
 
 1. Download or clone this repository.
-2. Open the dashboard file in Microsoft Excel.
+2. Open `Online Store Dashboard.xlsx` in Microsoft Excel.
 3. Use the slicers and filters to explore sales and profit by category, state, payment mode, customer, and month.
 4. Read the `Insights` file for a summary of the key findings.
 
